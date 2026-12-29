@@ -1,0 +1,27 @@
+{
+  "apps": [
+    {
+      "apkUrl": "https://github.com/yuliskov/SmartTube/releases/download/latest/smarttube_stable.apk",
+      "architectures": [],
+      "category": "Multimedia",
+      "conflictsWith": [],
+      "description": "YouTube client for Android TV. Free, open source, no ads, SponsorBlock.",
+      "deviceTypes": [
+        "tv"
+      ],
+      "iconUrl": "",
+      "id": "smarttube",
+      "minSdk": 18,
+      "name": "SmartTube",
+      "packageName": "com.liskovsoft.smarttubetv",
+      "sha256": "",
+      "sizeBytes": 0,
+      "targetSdk": 0,
+      "type": "App",
+      "updatedAt": "2026-12-28",
+      "versionCode": 0,
+      "versionName": "latest stable"
+    }
+  ],
+  "version": 1
+}
